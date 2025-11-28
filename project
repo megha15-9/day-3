@@ -1,0 +1,41 @@
+#    graphs
+
+import matplotlib.pyplot as plt
+x= (1,2,3,4)
+y= (6,7,8,9)
+plt.plot(x,y)
+plt.title("student sub vs marks")
+plt.xlabe1("no")
+plt.ylabe1("marks")
+plt.show()
+
+
+subject = ("chemistry","physics","english","maths")
+marks = ("88","89","90","55")
+plt.bar(x,y)
+
+
+plt.title("student sub vs marks")
+plt.xlabe1("subject")
+plt.ylabe1("marks")
+plt.show()
+
+#   speech recognisation 
+
+import pyttsx3
+
+speaker = pyttsx3.init()
+speaker.say("Megha ")
+speaker.runAndWait()
+import speech_recognition as sr
+
+with sr.Microphone() as source:
+    print("Start Speaking ..........")
+    voice = mic.listen(source)
+    text = mic.recognize_google(voice)
+    print ("You said this : ", text )
+
+
+
+import pywhatkit
+pywhatkit.sendwhatmsg_instantly("+917357338051","Hello mam , my code is running properly , Thank you")
